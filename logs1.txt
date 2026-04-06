@@ -1,0 +1,4 @@
+ERROR: Disk full
+WARNING: CPU high
+INFO: Service started
+ERROR: Timeout
