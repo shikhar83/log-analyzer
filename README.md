@@ -1,9 +1,12 @@
-Log Analyzer Tool
+# Log Analyzer CLI Tool
 
-This is a Python CLI tool that analyzes log files and counts:
+A simple Python command-line tool to analyze log files and count:
+
 - ERROR
 - WARNING
 - INFO
 
-Usage:
+## Usage
+
+```bash
 python3 log_analyzer.py logs1.txt
