@@ -1,5 +1,4 @@
 import sys
-
 #file_path = input("Enter the file path: ")
 error = 0
 warning = 0
